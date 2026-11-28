@@ -29,4 +29,4 @@ Public reviewer guidance was collected from publisher websites. Excerpts and acc
 * **Conditional**: upload explicitly permitted under stated conditions.
 * **No policy**: no publisher-level rule identified. This does not mean permission.
 
-Markers a) and b) flag limited scope, as in Table 1: a) one imprint only; b) public AI platforms only.
+Markers a) and b) flag limited scope, as in Table 1: a) one division or imprint only; b) public AI platforms only.
